@@ -2,6 +2,8 @@
 
 A self-contained, accessible **Loan EMI Calculator** built with **React + TypeScript + Vite**, also registered as a standard Shadow DOM Web Component (`<emi-calculator>`).
 
+**Live Demo:** https://amar209.github.io/EMI-calculator-/
+
 ## Features
 
 - **Inputs**: Loan Amount, Annual Interest Rate (%), and Loan Tenure with a **Years / Months** unit toggle.
